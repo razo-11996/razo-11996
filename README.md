@@ -2,8 +2,6 @@
 
 ### Full Stack Software Engineer • Armenia 🇦🇲
 
-I build scalable, high-performance web applications using modern JavaScript ecosystems.
-
 ---
 
 ## 🧰 Core Tech Stack
